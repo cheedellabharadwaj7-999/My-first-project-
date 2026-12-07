@@ -1,2 +1,2 @@
 # My-first-project-
-My clg programming project 
+My hostel management project 
